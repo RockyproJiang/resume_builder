@@ -1,0 +1,56 @@
+/* =========================================================
+   简历工坊 · 全局样式（工作台界面）
+   配色：暖米底 + 黛蓝主操作 + 赤陶强调，更有层次的一套设计
+   ========================================================= */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #ede9df;
+  --bg-dot: rgba(90, 74, 54, 0.07);
+  --panel: #fffdf8;
+  --panel-2: #f6f3ea;
+  --panel-3: #efeadf;
+  --ink: #2b2b28;
+  --ink-2: #5c5b54;
+  --ink-3: #8f8d84;
+  --line: #ded9cb;
+  --line-2: #cdc8b6;
+  --accent: #3e5c76;        /* 黛蓝：主操作 */
+  --accent-2: #8a3b28;      /* 深赤陶：危险 / 删除 */
+  --accent-soft: #e7eef4;
+  --terra: #c4693f;         /* 赤陶：强调/导出 */
+  --terra-soft: #f7e9e1;
+  --green: #6e8b5e;
+  --bg-2: #e7e3d8;
+  --mono: 'JetBrains Mono', 'Consolas', 'SFMono-Regular', monospace;
+  --radius: 10px;
+  --radius-sm: 7px;
+  --shadow-sm: 0 1px 4px rgba(43,43,40,.07);
+  --shadow-md: 0 4px 14px rgba(43,43,40,.1);
+  --shadow-lg: 0 12px 32px rgba(43,43,40,.18);
+  font-size: 14px;
+}
+
+body {
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font-family: inherit; cursor: pointer; }
+
+input, select, textarea { font-family: inherit; font-size: 13px; color: var(--ink); }
+
+/* 通用弹层卡片：顶栏「载入预设」「导出中心」下拉都用它，必须是不透明底 */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: #c6c1b1; border-radius: 6px; border: 2px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-thumb:hover { background: #b0ab99; background-clip: content-box; }
+::-webkit-scrollbar-track { background: transparent; }
